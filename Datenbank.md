@@ -6,10 +6,9 @@ Die Userdaten tabelle enthält
 - Die AgID's des Users
 - Klarnamen
 - Email
-- Passworthash
-- Salt
+- Passworthash (gesaltet)
 
-und ermöglicht die Ausgabe von einzelnen Elementen, als auch von ganzen Spalten, nach UserID, AgID, Klarnamen und Email.
+und ermöglicht die Ausgabe von einzelnen Elementen, als auch von ganzen Spalten, nach UserID, AgID, Klarnamen und Email. Zum Abgleich von Hash mit Passwort wird die Library bcrypt benutzt, das Abspeichern des Saltes ist daher nicht nötig.
 
 ## Userkalender
 Die Userkalender Tabelle enthält
