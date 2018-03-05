@@ -13,7 +13,6 @@ und ermöglicht die Ausgabe von einzelnen Elementen, als auch von ganzen Spalten
 ## Userkalender
 Die Userkalender Tabelle enthält
 - UserID
-- Verfügbarkeit an einem Bestimmten Datum
 
 und ermöglicht die Außgabe von einzelnen Daten, Datengruppen, als auch ganzer Spalten,nach User und Datum.
 
@@ -30,8 +29,5 @@ und ermöglicht die Ausgabe von einzelnen Daten, als auch ganzer Spalten und die
 Die Event Tabelle enthält
 - EventID
 - AgID
-- DateRange
-- BestT
-- Deadline
 
 und ermöglicht die Ausgabe von einzelnen Daten, als auch ganzer Spalten, nach AgId und EventID.
