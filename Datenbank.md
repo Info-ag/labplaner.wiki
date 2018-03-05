@@ -19,6 +19,7 @@ und ermöglicht die Außgabe von einzelnen Daten, Datengruppen, als auch ganzer 
 
 ## AG
 Die AG Tabelle entält
+- Name der AG
 - AgID
 - UserID's der Mitglieder
 - UserID's der Mentoren/Administratoren der jeweiligen AG
